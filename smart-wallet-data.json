@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:41:08.532471+00:00",
+  "updatedAt": "2027-01-02T10:49:07.061032+00:00",
   "version": 1,
   "mode": "REAL",
   "network": "Solana",
@@ -11,223 +11,165 @@
   "stats": {
     "tokensScanned": 8,
     "walletsAnalyzed": 18,
-    "recentBuys": 9,
-    "smartMoneyAlerts": 0
+    "recentBuys": 8,
+    "smartMoneyAlerts": 1
   },
   "tokens": [
     {
-      "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
+      "mint": "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump",
       "source": "DEX Latest Profiles",
-      "description": "a self replicating faucat",
-      "symbol": "FAUCAT",
-      "name": "faucat",
-      "priceUsd": 1.367e-05,
-      "liquidityUsd": 0,
-      "marketCap": 13674.57,
-      "pairCreatedAt": 1798860777000,
-      "dex": "pumpfun",
-      "dexUrl": "https://dexscreener.com/solana/9tyqzwghfmtwwp5iyvoevpdymovv2g1giltntrkskfzq"
-    },
-    {
-      "mint": "7bAvAemU59GNteoHFwhF8iTzQazKLLrhzWLJFbt2AGiN",
-      "source": "DEX Latest Profiles",
-      "description": "AGI News is a live English-language news channel. AI presenters explain the stories behind global headlines, markets, weather, sports and culture, and take selected questions from viewers. AGIN is the channel’s token on Solana.",
-      "symbol": "AGIN",
-      "name": "AGI News",
-      "priceUsd": 7.499e-06,
-      "liquidityUsd": 0,
-      "marketCap": 7499.16,
-      "pairCreatedAt": 1798857439000,
-      "dex": "pumpfun",
-      "dexUrl": "https://dexscreener.com/solana/25mxjaznuks3e7nmw8zkz2gstnzvhpnv8sce9xmflyrq"
-    },
-    {
-      "mint": "6swmMfDavfhBSgETLaYG1EQB8vYoC3vm3JKTwzFvpump",
-      "source": "DEX Latest Profiles",
-      "description": "launch self-propagating tokens that parasitize volume, proliferate autonomously, and metabolize fees into liquidity.",
-      "symbol": "worm",
-      "name": "self-propagating-worm",
-      "priceUsd": 4.059e-06,
-      "liquidityUsd": 0,
-      "marketCap": 4059.29,
-      "pairCreatedAt": 1798860543000,
-      "dex": "pumpfun",
-      "dexUrl": "https://dexscreener.com/solana/ddns2twzkegdublewa3dxy1wl7usneajaqfqzmmmovjt"
-    },
-    {
-      "mint": "9jcK8xSHkxhJz83qyVzMrtA54LkDMaXBp4Qf6ftxpump",
-      "source": "DEX Latest Profiles",
-      "description": "",
-      "symbol": "WN",
-      "name": "War News",
-      "priceUsd": 2.938e-06,
-      "liquidityUsd": 0,
-      "marketCap": 2938.65,
-      "pairCreatedAt": 1798860248000,
-      "dex": "pumpfun",
-      "dexUrl": "https://dexscreener.com/solana/btszm6t3hkhdyks2q5cbdhb3tbfffy2mwsd7692ar1ab"
-    },
-    {
-      "mint": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
-      "source": "DEX Latest Profiles",
-      "description": "LiveWar is a real-time war tracker built by Igor Marinelli, CEO of Tractian, a $1.4B AI company.\n\nAn interactive 3D globe that lets anyone track global conflicts, compare news coverage from opposing sides and replay historical events.\n\nCreator fees g",
-      "symbol": "LiveWar",
-      "name": "LiveWar",
-      "priceUsd": 0.0006617,
-      "liquidityUsd": 55039.64,
-      "marketCap": 660874.0,
-      "pairCreatedAt": 1798852555000,
+      "description": "the first matrix-style bonding curve. one side issues supply, the other permanently burns it at s = Σ wᵢrᵢ, where C v = λ v",
+      "symbol": "matrix",
+      "name": "matrix curve",
+      "priceUsd": 1.635e-06,
+      "liquidityUsd": 1564.58,
+      "marketCap": 1628.0,
+      "pairCreatedAt": 1798885689000,
       "dex": "pumpswap",
-      "dexUrl": "https://dexscreener.com/solana/8lpkfaguprxsu4jnnzn7hzsjmefhbgug9dje9sn4tuf9"
+      "dexUrl": "https://dexscreener.com/solana/gmu9bta8usb6fbf4fvm3aqnfqsscudpewbyhrovbsaqd"
     },
     {
-      "mint": "G6kYE8GbGiMbzcY1Rnf48f14cwDHdiY6cuoyEKGpump",
+      "mint": "13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump",
       "source": "DEX Latest Profiles",
       "description": "",
-      "symbol": "Potato",
-      "name": "Potato",
-      "priceUsd": 1.739e-06,
+      "symbol": "IPO",
+      "name": "IPO Pad",
+      "priceUsd": 1.306e-05,
       "liquidityUsd": 0,
-      "marketCap": 1739.31,
-      "pairCreatedAt": 1798858772000,
+      "marketCap": 13066.07,
+      "pairCreatedAt": 1798884883000,
       "dex": "pumpfun",
-      "dexUrl": "https://dexscreener.com/solana/j9diyy8arruhswn77utfsqhw9bf1gxcxng5wxstv7ula"
+      "dexUrl": "https://dexscreener.com/solana/cnk36dm3w939bracyqiyjciukklyv4nc7jwxw1zp82mu"
     },
     {
-      "mint": "C7sR5Sdnqxkwzj9Xw7jzpkwuaJJNeaJvCn9jAAezpump",
+      "mint": "GX7NRjvWVeaKqFdd57UggKdBad8qiSNtVqGnuh6rHrMk",
       "source": "DEX Latest Profiles",
-      "description": "Money your AI agent can program.",
-      "symbol": "CLOT",
-      "name": "Bloodchain",
-      "priceUsd": 7.804e-06,
+      "description": "",
+      "symbol": "cigcat",
+      "name": "cigcat",
+      "priceUsd": 4.857e-06,
       "liquidityUsd": 0,
-      "marketCap": 7804.94,
-      "pairCreatedAt": 1798858071000,
+      "marketCap": 4857.26,
+      "pairCreatedAt": 1798884162000,
       "dex": "pumpfun",
-      "dexUrl": "https://dexscreener.com/solana/bj8pcq3w83k9pwxjc1hrkldrmcwtuqicrudbdrfp6qiq"
+      "dexUrl": "https://dexscreener.com/solana/h6ihk86rubk9jd4mstbnxiqqsibzzmdwwbdwhinf7xxl"
     },
     {
-      "mint": "G6EJCC6MbwhePRJ9pgvVUqbDkrsYCvz6hLCUfvYWpump",
+      "mint": "9ywuBW6Fhcx3PUVdkuW2WiXc6o81VDHjWPNhaFFE86yE",
       "source": "DEX Latest Profiles",
-      "description": "Just a Peace Guy",
-      "symbol": "Peaceguy",
-      "name": "Just a Peace Guy",
-      "priceUsd": 3.349e-06,
+      "description": "RUSH — For the love of the SatRush ecosystem 🧡\n\nThis token was created purely for fun and out of appreciation for the incredible ecosystem being built around SatRush, Milk Money and everything connected to it.\n\nIt all started with mining on SatRush, ",
+      "symbol": "Rush",
+      "name": "Rush",
+      "priceUsd": 4.717e-05,
+      "liquidityUsd": 18590.89,
+      "marketCap": 47176.0,
+      "pairCreatedAt": 1798813492000,
+      "dex": "raydium",
+      "dexUrl": "https://dexscreener.com/solana/6wjmrdpkjhmk1uggdyn3jfkjtyfuenzuqm4273thcwsn"
+    },
+    {
+      "mint": "7KX7czb6rWXVGo4kfe4eoPnmAWSkRiDSdFbm895Npump",
+      "source": "DEX Latest Profiles",
+      "description": "",
+      "symbol": "FAUCET",
+      "name": "Faucet",
+      "priceUsd": 1.828e-06,
       "liquidityUsd": 0,
-      "marketCap": 3349.22,
-      "pairCreatedAt": 1789966052000,
+      "marketCap": 1828.47,
+      "pairCreatedAt": 1798884594000,
       "dex": "pumpfun",
-      "dexUrl": "https://dexscreener.com/solana/adtydzl2jdtjtay5b4ufgnw2n9stewui8dfqgmieouhp"
+      "dexUrl": "https://dexscreener.com/solana/hmxqo3cj7pjt2x2xo3jafggsfzps7cakdh8g19kephrm"
+    },
+    {
+      "mint": "7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump",
+      "source": "DEX Latest Profiles",
+      "description": "",
+      "symbol": "FRONTLINE",
+      "name": "Frontline Opensource Intel",
+      "priceUsd": 5.997e-06,
+      "liquidityUsd": 0,
+      "marketCap": 5997.17,
+      "pairCreatedAt": 1798880833000,
+      "dex": "pumpfun",
+      "dexUrl": "https://dexscreener.com/solana/6n5ome6eccydtvrxmixax73jzzumd6l25m2oatuvvfya"
+    },
+    {
+      "mint": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump",
+      "source": "DEX Latest Profiles",
+      "description": "THIS IS GOOD HE'S FINALLY RELEASING IT - Ashen just made POKEMON with Grok 5 called \"Monstead\".\n\nHe actually wants his game to become MASSIVE and alive so he's removed all copyright.\n\nThis could be one of the biggest legit games from Grok 5.\n\nITS GOT",
+      "symbol": "MONSTEAD",
+      "name": "Monstead",
+      "priceUsd": 2.123e-05,
+      "liquidityUsd": 8449.18,
+      "marketCap": 21202.0,
+      "pairCreatedAt": 1798884305000,
+      "dex": "pumpswap",
+      "dexUrl": "https://dexscreener.com/solana/ai9x2vgs47xc4sfay6xg4cqyerdq4lhd6oodgz8hxak4"
+    },
+    {
+      "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+      "source": "DEX Latest Profiles",
+      "description": "A live call-in show hosted by an AI with a red phone and no manners. Pick up the phone on the site and you're on the air. Creator fees pay for the show.",
+      "symbol": "AOH",
+      "name": "America on Hold",
+      "priceUsd": 1.641e-05,
+      "liquidityUsd": 7182.46,
+      "marketCap": 16405.0,
+      "pairCreatedAt": 1798883529000,
+      "dex": "pumpswap",
+      "dexUrl": "https://dexscreener.com/solana/7vyzxrxiuxturqgstxy63mhxcj3ynjc9jfahrydrh7xf"
     }
   ],
   "wallets": [
     {
-      "address": "7jWU2UBX7nKEFSXndbjR3NoSmgeqhL6Fh9fA1Vd7GaRe",
-      "shortAddress": "7jWU2...GaRe",
-      "tag": "High Activity Candidate",
-      "walletType": "SMART WALLET",
-      "isWhale": false,
-      "isWhaleCandidate": false,
-      "smartScore": 90,
-      "swapCount": 23,
-      "recentSwaps7d": 23,
-      "distinctTokens": 19,
-      "discoverySignals": 1,
-      "totalObservedSwapSol": 1.3729,
-      "recentSwapSol7d": 1.3729,
-      "maxSwapSol": 0.8572,
-      "discoveredOn": [
-        "G6kYE8GbGiMbzcY1Rnf48f14cwDHdiY6cuoyEKGpump"
-      ],
-      "latestBuy": {
-        "mint": "G6kYE8GbGiMbzcY1Rnf48f14cwDHdiY6cuoyEKGpump",
-        "symbol": "Potato",
-        "amount": 11420155.640008,
-        "timestamp": 1798860803,
-        "ageSeconds": 465
-      }
-    },
-    {
-      "address": "H2a2fzVoQMHu9Wtfrxnaax4qGRgMxgz4UTMZ1RpxcVZZ",
-      "shortAddress": "H2a2f...cVZZ",
-      "tag": "High Activity Candidate",
-      "walletType": "SMART WALLET",
-      "isWhale": false,
-      "isWhaleCandidate": false,
-      "smartScore": 90,
-      "swapCount": 14,
-      "recentSwaps7d": 14,
-      "distinctTokens": 15,
-      "discoverySignals": 1,
-      "totalObservedSwapSol": 0.0045,
-      "recentSwapSol7d": 0.0045,
-      "maxSwapSol": 0.0008,
-      "discoveredOn": [
-        "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump"
-      ],
-      "latestBuy": {
-        "mint": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
-        "symbol": "LiveWar",
-        "amount": 940755.951795,
-        "timestamp": 1798858573,
-        "ageSeconds": 2695
-      }
-    },
-    {
-      "address": "5W8jkX5W18koB8hUdEEcRTeb41zBFxAzqzR7vDbzn7qj",
-      "shortAddress": "5W8jk...n7qj",
-      "tag": "High Activity Candidate",
-      "walletType": "SMART WALLET",
-      "isWhale": false,
-      "isWhaleCandidate": false,
-      "smartScore": 90,
-      "swapCount": 13,
-      "recentSwaps7d": 13,
-      "distinctTokens": 11,
-      "discoverySignals": 1,
-      "totalObservedSwapSol": 0.0741,
-      "recentSwapSol7d": 0.0741,
-      "maxSwapSol": 0.0115,
-      "discoveredOn": [
-        "6swmMfDavfhBSgETLaYG1EQB8vYoC3vm3JKTwzFvpump"
-      ],
-      "latestBuy": {
-        "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-        "symbol": "H85jj...pump",
-        "amount": 5233.683275,
-        "timestamp": 1798859771,
-        "ageSeconds": 1497
-      }
-    },
-    {
-      "address": "6MoafZQTXjuyTrfQJ8Y2JmzjekuqPSUeTJCn6nFLiqNc",
-      "shortAddress": "6Moaf...iqNc",
+      "address": "3Bfz5m771c6KQiZdXLdZRZRawqug6HCi4bFUp4GQ62kB",
+      "shortAddress": "3Bfz5...62kB",
       "tag": "Emerging Large Smart Money Activity",
       "walletType": "SMART WHALE CANDIDATE",
       "isWhale": false,
       "isWhaleCandidate": true,
       "smartScore": 90,
-      "swapCount": 13,
-      "recentSwaps7d": 13,
-      "distinctTokens": 12,
+      "swapCount": 25,
+      "recentSwaps7d": 25,
+      "distinctTokens": 19,
       "discoverySignals": 1,
-      "totalObservedSwapSol": 23.9332,
-      "recentSwapSol7d": 23.9332,
-      "maxSwapSol": 8.1781,
+      "totalObservedSwapSol": 15.9753,
+      "recentSwapSol7d": 15.9753,
+      "maxSwapSol": 9.6205,
       "discoveredOn": [
-        "G6EJCC6MbwhePRJ9pgvVUqbDkrsYCvz6hLCUfvYWpump"
+        "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH"
       ],
       "latestBuy": {
-        "mint": "EoEZB8NnvD3xgPrnDcAfVcLQVmnqGXXanCQemLpjMwcv",
-        "symbol": "EoEZB...Mwcv",
-        "amount": 16764565.51009,
-        "timestamp": 1798861012,
-        "ageSeconds": 256
+        "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+        "symbol": "AOH",
+        "amount": 173521.373717,
+        "timestamp": 1798884276,
+        "ageSeconds": 2671
       }
     },
     {
-      "address": "9v5HKxy4kxVijY1dX3X2L4RoSG9vsNS59b3NeNLatw2Y",
-      "shortAddress": "9v5HK...tw2Y",
+      "address": "6P24SzoWf4Eyam2zfW3GEDU7KixbcjEFNbcHt1pzXMwu",
+      "shortAddress": "6P24S...XMwu",
+      "tag": "High Activity Candidate",
+      "walletType": "SMART WALLET",
+      "isWhale": false,
+      "isWhaleCandidate": false,
+      "smartScore": 90,
+      "swapCount": 15,
+      "recentSwaps7d": 15,
+      "distinctTokens": 34,
+      "discoverySignals": 1,
+      "totalObservedSwapSol": 0.0,
+      "recentSwapSol7d": 0.0,
+      "maxSwapSol": 0.0,
+      "discoveredOn": [
+        "7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump"
+      ],
+      "latestBuy": null
+    },
+    {
+      "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+      "shortAddress": "GpMZb...xFbL",
       "tag": "High Activity Candidate",
       "walletType": "SMART WALLET",
       "isWhale": false,
@@ -235,249 +177,241 @@
       "smartScore": 90,
       "swapCount": 10,
       "recentSwaps7d": 10,
-      "distinctTokens": 15,
+      "distinctTokens": 29,
       "discoverySignals": 1,
-      "totalObservedSwapSol": 2.1983,
-      "recentSwapSol7d": 2.1983,
-      "maxSwapSol": 0.8403,
+      "totalObservedSwapSol": 0.0,
+      "recentSwapSol7d": 0.0,
+      "maxSwapSol": 0.0,
       "discoveredOn": [
-        "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump"
+        "9ywuBW6Fhcx3PUVdkuW2WiXc6o81VDHjWPNhaFFE86yE"
       ],
       "latestBuy": {
-        "mint": "H8jDPmzSCURnQ42jVWdoiiLuWXAzF2iwEVdRGeCRf981",
-        "symbol": "H8jDP...f981",
-        "amount": 5463741.617415,
-        "timestamp": 1798857483,
-        "ageSeconds": 3785
+        "mint": "5NJfQ6UQ1LJTxtKLrsZQcbiSUWequSD6aZLNJaN7Zviv",
+        "symbol": "5NJfQ...Zviv",
+        "amount": 0.090527,
+        "timestamp": 1798886961,
+        "ageSeconds": 0
       }
     },
     {
-      "address": "Bs4CNbVoZMAChvjwPgxqFLYrgKDJpTu7GZP5pFU4mpNN",
-      "shortAddress": "Bs4CN...mpNN",
-      "tag": "High Activity Candidate",
-      "walletType": "SMART WALLET",
+      "address": "EvtZnaNFCVxPKBFtQAoYYPprDEziTCYfmZBqGVCoLoob",
+      "shortAddress": "EvtZn...Loob",
+      "tag": "Emerging Large Smart Money Activity",
+      "walletType": "SMART WHALE CANDIDATE",
       "isWhale": false,
-      "isWhaleCandidate": false,
+      "isWhaleCandidate": true,
+      "smartScore": 87,
+      "swapCount": 19,
+      "recentSwaps7d": 19,
+      "distinctTokens": 6,
+      "discoverySignals": 1,
+      "totalObservedSwapSol": 26.8345,
+      "recentSwapSol7d": 26.8345,
+      "maxSwapSol": 4.0022,
+      "discoveredOn": [
+        "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH"
+      ],
+      "latestBuy": {
+        "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+        "symbol": "AOH",
+        "amount": 11764173.644705,
+        "timestamp": 1798884949,
+        "ageSeconds": 1998
+      }
+    },
+    {
+      "address": "7f6abYETDCSTBcEAi4TJX4sNrVK4C6HdAaKhkxCDDA4y",
+      "shortAddress": "7f6ab...DA4y",
+      "tag": "Emerging Large Smart Money Activity",
+      "walletType": "SMART WHALE CANDIDATE",
+      "isWhale": false,
+      "isWhaleCandidate": true,
       "smartScore": 86,
       "swapCount": 9,
       "recentSwaps7d": 9,
       "distinctTokens": 7,
       "discoverySignals": 1,
-      "totalObservedSwapSol": 0.3531,
-      "recentSwapSol7d": 0.3531,
-      "maxSwapSol": 0.0813,
+      "totalObservedSwapSol": 12.0637,
+      "recentSwapSol7d": 12.0637,
+      "maxSwapSol": 12.0575,
       "discoveredOn": [
-        "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump"
+        "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump"
       ],
       "latestBuy": {
-        "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-        "symbol": "EKpQG...zcjm",
-        "amount": 35.367004,
-        "timestamp": 1798838356,
-        "ageSeconds": 22912
+        "mint": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump",
+        "symbol": "MONSTEAD",
+        "amount": 14343012.547358,
+        "timestamp": 1798884858,
+        "ageSeconds": 2089
       }
     },
     {
-      "address": "F3qHr7ACLWiuY9s7VdjYcyKCTtE5XHoCAXZTmTwXsUkY",
-      "shortAddress": "F3qHr...sUkY",
-      "tag": "Large Wallet Activity",
-      "walletType": "WHALE",
-      "isWhale": true,
-      "isWhaleCandidate": false,
-      "smartScore": 78,
-      "swapCount": 7,
-      "recentSwaps7d": 7,
-      "distinctTokens": 6,
-      "discoverySignals": 1,
-      "totalObservedSwapSol": 44.5126,
-      "recentSwapSol7d": 44.5126,
-      "maxSwapSol": 32.0019,
-      "discoveredOn": [
-        "9jcK8xSHkxhJz83qyVzMrtA54LkDMaXBp4Qf6ftxpump"
-      ],
-      "latestBuy": {
-        "mint": "9jcK8xSHkxhJz83qyVzMrtA54LkDMaXBp4Qf6ftxpump",
-        "symbol": "WN",
-        "amount": 41891456.153971,
-        "timestamp": 1798860588,
-        "ageSeconds": 680
-      }
-    },
-    {
-      "address": "HMjMJZsQp6ykQyNSk8ZdmcJnNg5w9tRdU3q1DG3sW4ag",
-      "shortAddress": "HMjMJ...W4ag",
+      "address": "Gmu9bta8usB6FBF4fvm3AqNfqsScUDPEWBYhRoVBsaqD",
+      "shortAddress": "Gmu9b...saqD",
       "tag": "Early Activity Candidate",
       "walletType": "SMART WALLET",
       "isWhale": false,
       "isWhaleCandidate": false,
-      "smartScore": 74,
-      "swapCount": 5,
-      "recentSwaps7d": 5,
-      "distinctTokens": 7,
-      "discoverySignals": 1,
-      "totalObservedSwapSol": 4.7786,
-      "recentSwapSol7d": 4.7786,
-      "maxSwapSol": 2.7079,
-      "discoveredOn": [
-        "7bAvAemU59GNteoHFwhF8iTzQazKLLrhzWLJFbt2AGiN"
-      ],
-      "latestBuy": {
-        "mint": "7bAvAemU59GNteoHFwhF8iTzQazKLLrhzWLJFbt2AGiN",
-        "symbol": "AGIN",
-        "amount": 19536251.605882,
-        "timestamp": 1798860376,
-        "ageSeconds": 892
-      }
-    },
-    {
-      "address": "7zyowp3jJHuVTm5VBkht21EgZHmbFTZR3edTAeqcy8Da",
-      "shortAddress": "7zyow...y8Da",
-      "tag": "Active Wallet",
-      "walletType": "ACTIVE WALLET",
-      "isWhale": false,
-      "isWhaleCandidate": false,
-      "smartScore": 58,
-      "swapCount": 3,
-      "recentSwaps7d": 3,
-      "distinctTokens": 6,
+      "smartScore": 83,
+      "swapCount": 17,
+      "recentSwaps7d": 17,
+      "distinctTokens": 4,
       "discoverySignals": 1,
       "totalObservedSwapSol": 0.0,
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump"
+        "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump"
       ],
       "latestBuy": {
-        "mint": "D5eCdtxHPhWhK8vEt9zCNRneknMY2bFuc11DwFXpump",
-        "symbol": "D5eCd...pump",
-        "amount": 18287571.342841,
-        "timestamp": 1798856849,
-        "ageSeconds": 4419
+        "mint": "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump",
+        "symbol": "matrix",
+        "amount": 4217329.874268,
+        "timestamp": 1798886945,
+        "ageSeconds": 2
       }
     },
     {
-      "address": "bJ88t2wQDm939LueY71Kta5NV7HwF88sZRyDr8fo3sU",
-      "shortAddress": "bJ88t...o3sU",
-      "tag": "Wallet Under Review",
-      "walletType": "WATCHLIST",
+      "address": "6fsoeniAAQBYLe3MsdwC2ZstRJPmArF8jDXgi95iZvco",
+      "shortAddress": "6fsoe...Zvco",
+      "tag": "Early Activity Candidate",
+      "walletType": "SMART WALLET",
       "isWhale": false,
       "isWhaleCandidate": false,
-      "smartScore": 39,
-      "swapCount": 0,
-      "recentSwaps7d": 0,
-      "distinctTokens": 7,
-      "discoverySignals": 1,
-      "totalObservedSwapSol": 0.0,
-      "recentSwapSol7d": 0.0,
-      "maxSwapSol": 0.0,
-      "discoveredOn": [
-        "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump"
-      ],
-      "latestBuy": null
-    },
-    {
-      "address": "J9diYy8ARRUHSWN77UtfsQHw9BF1GxCxNg5WXSTV7uLa",
-      "shortAddress": "J9diY...7uLa",
-      "tag": "Wallet Under Review",
-      "walletType": "WATCHLIST",
-      "isWhale": false,
-      "isWhaleCandidate": false,
-      "smartScore": 36,
-      "swapCount": 1,
-      "recentSwaps7d": 1,
+      "smartScore": 79,
+      "swapCount": 26,
+      "recentSwaps7d": 26,
       "distinctTokens": 2,
       "discoverySignals": 1,
       "totalObservedSwapSol": 0.0,
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "G6kYE8GbGiMbzcY1Rnf48f14cwDHdiY6cuoyEKGpump"
+        "9ywuBW6Fhcx3PUVdkuW2WiXc6o81VDHjWPNhaFFE86yE"
       ],
-      "latestBuy": null
+      "latestBuy": {
+        "mint": "9ywuBW6Fhcx3PUVdkuW2WiXc6o81VDHjWPNhaFFE86yE",
+        "symbol": "Rush",
+        "amount": 205317.439694,
+        "timestamp": 1798823791,
+        "ageSeconds": 63156
+      }
     },
     {
-      "address": "D2KCTZFSGX6pGxq6Lgbrjb4Xf1StGnrSzg9RNNAxFok3",
-      "shortAddress": "D2KCT...Fok3",
-      "tag": "Wallet Under Review",
-      "walletType": "WATCHLIST",
+      "address": "BFpHMRN8ZtEcFpcKbyi2jSE7WtogpqqKKBs5Lyt9qeLm",
+      "shortAddress": "BFpHM...qeLm",
+      "tag": "Early Activity Candidate",
+      "walletType": "SMART WALLET",
       "isWhale": false,
       "isWhaleCandidate": false,
-      "smartScore": 31,
-      "swapCount": 0,
-      "recentSwaps7d": 0,
-      "distinctTokens": 3,
+      "smartScore": 78,
+      "swapCount": 6,
+      "recentSwaps7d": 6,
+      "distinctTokens": 10,
+      "discoverySignals": 1,
+      "totalObservedSwapSol": 0.0051,
+      "recentSwapSol7d": 0.0051,
+      "maxSwapSol": 0.0019,
+      "discoveredOn": [
+        "GX7NRjvWVeaKqFdd57UggKdBad8qiSNtVqGnuh6rHrMk"
+      ],
+      "latestBuy": {
+        "mint": "HX2fEDf4ccBhhv4HsWJt29z2srpsDZR9TgsyoXmTpump",
+        "symbol": "HX2fE...pump",
+        "amount": 9820652.410957,
+        "timestamp": 1798877741,
+        "ageSeconds": 9206
+      }
+    },
+    {
+      "address": "4sKQh5Yysr5EsCp33torfN4Cm1wia5fK97MT9PP3Bc3c",
+      "shortAddress": "4sKQh...Bc3c",
+      "tag": "Early Activity Candidate",
+      "walletType": "SMART WALLET",
+      "isWhale": false,
+      "isWhaleCandidate": false,
+      "smartScore": 78,
+      "swapCount": 6,
+      "recentSwaps7d": 6,
+      "distinctTokens": 12,
+      "discoverySignals": 1,
+      "totalObservedSwapSol": 0.8406,
+      "recentSwapSol7d": 0.8406,
+      "maxSwapSol": 0.8352,
+      "discoveredOn": [
+        "7KX7czb6rWXVGo4kfe4eoPnmAWSkRiDSdFbm895Npump"
+      ],
+      "latestBuy": {
+        "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+        "symbol": "EsFhx...CMmE",
+        "amount": 31.124359,
+        "timestamp": 1798883112,
+        "ageSeconds": 3835
+      }
+    },
+    {
+      "address": "5NwxJy3jSFb2w9z3NwPHS7TmjWwfbcmLD1oKM95MZf1V",
+      "shortAddress": "5NwxJ...Zf1V",
+      "tag": "Active Wallet",
+      "walletType": "ACTIVE WALLET",
+      "isWhale": false,
+      "isWhaleCandidate": false,
+      "smartScore": 68,
+      "swapCount": 4,
+      "recentSwaps7d": 4,
+      "distinctTokens": 17,
       "discoverySignals": 1,
       "totalObservedSwapSol": 0.0,
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "C7sR5Sdnqxkwzj9Xw7jzpkwuaJJNeaJvCn9jAAezpump"
+        "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump"
       ],
       "latestBuy": null
     },
     {
-      "address": "CTTDRvNLhH4VkdkLhWohy1RoPZDM5nQGdKtx8xyeV7tw",
-      "shortAddress": "CTTDR...V7tw",
+      "address": "FC9nznWcJSh9Kvgujvd8AvWpD3uYiaCxWRiDJKLPj7Tk",
+      "shortAddress": "FC9nz...j7Tk",
       "tag": "Wallet Under Review",
       "walletType": "WATCHLIST",
       "isWhale": false,
       "isWhaleCandidate": false,
-      "smartScore": 27,
+      "smartScore": 40,
       "swapCount": 0,
       "recentSwaps7d": 0,
-      "distinctTokens": 1,
+      "distinctTokens": 10,
       "discoverySignals": 1,
       "totalObservedSwapSol": 0.0,
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "6swmMfDavfhBSgETLaYG1EQB8vYoC3vm3JKTwzFvpump"
+        "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump"
       ],
       "latestBuy": null
     },
     {
-      "address": "BtSzm6T3hkhDykS2Q5cBdHb3TbFFfY2mwsd7692AR1AB",
-      "shortAddress": "BtSzm...R1AB",
+      "address": "G5rbKXPDjnm5C2VCcjckqDaVJXiokLQbv5Tvn1NfWtoD",
+      "shortAddress": "G5rbK...WtoD",
       "tag": "Wallet Under Review",
       "walletType": "WATCHLIST",
       "isWhale": false,
       "isWhaleCandidate": false,
-      "smartScore": 27,
+      "smartScore": 29,
       "swapCount": 0,
       "recentSwaps7d": 0,
-      "distinctTokens": 1,
+      "distinctTokens": 2,
       "discoverySignals": 1,
       "totalObservedSwapSol": 0.0,
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "9jcK8xSHkxhJz83qyVzMrtA54LkDMaXBp4Qf6ftxpump"
+        "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump"
       ],
       "latestBuy": null
     },
     {
-      "address": "7rnTq4E9bgkYTqMx62142zAFXnyifkDdJgGZc8jNq1xg",
-      "shortAddress": "7rnTq...q1xg",
-      "tag": "Wallet Under Review",
-      "walletType": "WATCHLIST",
-      "isWhale": false,
-      "isWhaleCandidate": false,
-      "smartScore": 27,
-      "swapCount": 0,
-      "recentSwaps7d": 0,
-      "distinctTokens": 1,
-      "discoverySignals": 1,
-      "totalObservedSwapSol": 0.0,
-      "recentSwapSol7d": 0.0,
-      "maxSwapSol": 0.0,
-      "discoveredOn": [
-        "C7sR5Sdnqxkwzj9Xw7jzpkwuaJJNeaJvCn9jAAezpump"
-      ],
-      "latestBuy": null
-    },
-    {
-      "address": "25MxjAznUkS3e7Nmw8ZKz2GstNZvHPNv8sCe9xmFLYRq",
-      "shortAddress": "25Mxj...LYRq",
+      "address": "CNK36dm3W939braCYqiYJCiukkLyV4nC7JwxW1ZP82mU",
+      "shortAddress": "CNK36...82mU",
       "tag": "Wallet Under Review",
       "walletType": "WATCHLIST",
       "isWhale": false,
@@ -491,13 +425,13 @@
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "7bAvAemU59GNteoHFwhF8iTzQazKLLrhzWLJFbt2AGiN"
+        "13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump"
       ],
       "latestBuy": null
     },
     {
-      "address": "ADTydzL2jdtJtaY5B4uFGnW2n9StEwUi8DfqGmiEouHp",
-      "shortAddress": "ADTyd...ouHp",
+      "address": "B9K2wTQcRDLRLhMKFyRh2hPqHrr6VKiCC9yNGpkMUXrh",
+      "shortAddress": "B9K2w...UXrh",
       "tag": "Wallet Under Review",
       "walletType": "WATCHLIST",
       "isWhale": false,
@@ -511,13 +445,13 @@
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "G6EJCC6MbwhePRJ9pgvVUqbDkrsYCvz6hLCUfvYWpump"
+        "GX7NRjvWVeaKqFdd57UggKdBad8qiSNtVqGnuh6rHrMk"
       ],
       "latestBuy": null
     },
     {
-      "address": "C1HWvjfaA6Y33T59ULtGmrknjpmu4yaRALoL5tGF5fCS",
-      "shortAddress": "C1HWv...5fCS",
+      "address": "HmXqo3cj7PJT2X2Xo3JAfGGSFzps7cakDH8G19kePHrM",
+      "shortAddress": "HmXqo...PHrM",
       "tag": "Wallet Under Review",
       "walletType": "WATCHLIST",
       "isWhale": false,
@@ -531,102 +465,164 @@
       "recentSwapSol7d": 0.0,
       "maxSwapSol": 0.0,
       "discoveredOn": [
-        "7bAvAemU59GNteoHFwhF8iTzQazKLLrhzWLJFbt2AGiN"
+        "7KX7czb6rWXVGo4kfe4eoPnmAWSkRiDSdFbm895Npump"
+      ],
+      "latestBuy": null
+    },
+    {
+      "address": "6N5omE6eCCYDTVRXmiXax73JzZuMd6L25m2oAtUVVFyA",
+      "shortAddress": "6N5om...VFyA",
+      "tag": "Wallet Under Review",
+      "walletType": "WATCHLIST",
+      "isWhale": false,
+      "isWhaleCandidate": false,
+      "smartScore": 25,
+      "swapCount": 0,
+      "recentSwaps7d": 0,
+      "distinctTokens": 0,
+      "discoverySignals": 1,
+      "totalObservedSwapSol": 0.0,
+      "recentSwapSol7d": 0.0,
+      "maxSwapSol": 0.0,
+      "discoveredOn": [
+        "7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump"
+      ],
+      "latestBuy": null
+    },
+    {
+      "address": "5iuavzHTnZRGspMZwrD1y1DQ8XsQRNcmME6ySAX4HdPg",
+      "shortAddress": "5iuav...HdPg",
+      "tag": "Wallet Under Review",
+      "walletType": "WATCHLIST",
+      "isWhale": false,
+      "isWhaleCandidate": false,
+      "smartScore": 25,
+      "swapCount": 0,
+      "recentSwaps7d": 0,
+      "distinctTokens": 0,
+      "discoverySignals": 1,
+      "totalObservedSwapSol": 0.0,
+      "recentSwapSol7d": 0.0,
+      "maxSwapSol": 0.0,
+      "discoveredOn": [
+        "13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump"
+      ],
+      "latestBuy": null
+    },
+    {
+      "address": "6KLC7ng2QSWebkuDn3XWfSMEVrPozmEEGzFdLHqnagrg",
+      "shortAddress": "6KLC7...agrg",
+      "tag": "Wallet Under Review",
+      "walletType": "WATCHLIST",
+      "isWhale": false,
+      "isWhaleCandidate": false,
+      "smartScore": 25,
+      "swapCount": 0,
+      "recentSwaps7d": 0,
+      "distinctTokens": 0,
+      "discoverySignals": 1,
+      "totalObservedSwapSol": 0.0,
+      "recentSwapSol7d": 0.0,
+      "maxSwapSol": 0.0,
+      "discoveredOn": [
+        "13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump"
       ],
       "latestBuy": null
     }
   ],
   "recentBuys": [
     {
-      "wallet": "6MoafZQTXjuyTrfQJ8Y2JmzjekuqPSUeTJCn6nFLiqNc",
-      "shortWallet": "6Moaf...iqNc",
+      "wallet": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+      "shortWallet": "GpMZb...xFbL",
       "smartScore": 90,
-      "mint": "EoEZB8NnvD3xgPrnDcAfVcLQVmnqGXXanCQemLpjMwcv",
-      "symbol": "EoEZB...Mwcv",
-      "amount": 16764565.51009,
-      "timestamp": 1798861012,
-      "ageSeconds": 256
+      "mint": "5NJfQ6UQ1LJTxtKLrsZQcbiSUWequSD6aZLNJaN7Zviv",
+      "symbol": "5NJfQ...Zviv",
+      "amount": 0.090527,
+      "timestamp": 1798886961,
+      "ageSeconds": 0
     },
     {
-      "wallet": "7jWU2UBX7nKEFSXndbjR3NoSmgeqhL6Fh9fA1Vd7GaRe",
-      "shortWallet": "7jWU2...GaRe",
-      "smartScore": 90,
-      "mint": "G6kYE8GbGiMbzcY1Rnf48f14cwDHdiY6cuoyEKGpump",
-      "symbol": "Potato",
-      "amount": 11420155.640008,
-      "timestamp": 1798860803,
-      "ageSeconds": 465
+      "wallet": "Gmu9bta8usB6FBF4fvm3AqNfqsScUDPEWBYhRoVBsaqD",
+      "shortWallet": "Gmu9b...saqD",
+      "smartScore": 83,
+      "mint": "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump",
+      "symbol": "matrix",
+      "amount": 4217329.874268,
+      "timestamp": 1798886945,
+      "ageSeconds": 2
     },
     {
-      "wallet": "F3qHr7ACLWiuY9s7VdjYcyKCTtE5XHoCAXZTmTwXsUkY",
-      "shortWallet": "F3qHr...sUkY",
-      "smartScore": 78,
-      "mint": "9jcK8xSHkxhJz83qyVzMrtA54LkDMaXBp4Qf6ftxpump",
-      "symbol": "WN",
-      "amount": 41891456.153971,
-      "timestamp": 1798860588,
-      "ageSeconds": 680
+      "wallet": "EvtZnaNFCVxPKBFtQAoYYPprDEziTCYfmZBqGVCoLoob",
+      "shortWallet": "EvtZn...Loob",
+      "smartScore": 87,
+      "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+      "symbol": "AOH",
+      "amount": 11764173.644705,
+      "timestamp": 1798884949,
+      "ageSeconds": 1998
     },
     {
-      "wallet": "HMjMJZsQp6ykQyNSk8ZdmcJnNg5w9tRdU3q1DG3sW4ag",
-      "shortWallet": "HMjMJ...W4ag",
-      "smartScore": 74,
-      "mint": "7bAvAemU59GNteoHFwhF8iTzQazKLLrhzWLJFbt2AGiN",
-      "symbol": "AGIN",
-      "amount": 19536251.605882,
-      "timestamp": 1798860376,
-      "ageSeconds": 892
-    },
-    {
-      "wallet": "5W8jkX5W18koB8hUdEEcRTeb41zBFxAzqzR7vDbzn7qj",
-      "shortWallet": "5W8jk...n7qj",
-      "smartScore": 90,
-      "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-      "symbol": "H85jj...pump",
-      "amount": 5233.683275,
-      "timestamp": 1798859771,
-      "ageSeconds": 1497
-    },
-    {
-      "wallet": "H2a2fzVoQMHu9Wtfrxnaax4qGRgMxgz4UTMZ1RpxcVZZ",
-      "shortWallet": "H2a2f...cVZZ",
-      "smartScore": 90,
-      "mint": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
-      "symbol": "LiveWar",
-      "amount": 940755.951795,
-      "timestamp": 1798858573,
-      "ageSeconds": 2695
-    },
-    {
-      "wallet": "9v5HKxy4kxVijY1dX3X2L4RoSG9vsNS59b3NeNLatw2Y",
-      "shortWallet": "9v5HK...tw2Y",
-      "smartScore": 90,
-      "mint": "H8jDPmzSCURnQ42jVWdoiiLuWXAzF2iwEVdRGeCRf981",
-      "symbol": "H8jDP...f981",
-      "amount": 5463741.617415,
-      "timestamp": 1798857483,
-      "ageSeconds": 3785
-    },
-    {
-      "wallet": "7zyowp3jJHuVTm5VBkht21EgZHmbFTZR3edTAeqcy8Da",
-      "shortWallet": "7zyow...y8Da",
-      "smartScore": 58,
-      "mint": "D5eCdtxHPhWhK8vEt9zCNRneknMY2bFuc11DwFXpump",
-      "symbol": "D5eCd...pump",
-      "amount": 18287571.342841,
-      "timestamp": 1798856849,
-      "ageSeconds": 4419
-    },
-    {
-      "wallet": "Bs4CNbVoZMAChvjwPgxqFLYrgKDJpTu7GZP5pFU4mpNN",
-      "shortWallet": "Bs4CN...mpNN",
+      "wallet": "7f6abYETDCSTBcEAi4TJX4sNrVK4C6HdAaKhkxCDDA4y",
+      "shortWallet": "7f6ab...DA4y",
       "smartScore": 86,
-      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-      "symbol": "EKpQG...zcjm",
-      "amount": 35.367004,
-      "timestamp": 1798838356,
-      "ageSeconds": 22912
+      "mint": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump",
+      "symbol": "MONSTEAD",
+      "amount": 14343012.547358,
+      "timestamp": 1798884858,
+      "ageSeconds": 2089
+    },
+    {
+      "wallet": "3Bfz5m771c6KQiZdXLdZRZRawqug6HCi4bFUp4GQ62kB",
+      "shortWallet": "3Bfz5...62kB",
+      "smartScore": 90,
+      "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+      "symbol": "AOH",
+      "amount": 173521.373717,
+      "timestamp": 1798884276,
+      "ageSeconds": 2671
+    },
+    {
+      "wallet": "4sKQh5Yysr5EsCp33torfN4Cm1wia5fK97MT9PP3Bc3c",
+      "shortWallet": "4sKQh...Bc3c",
+      "smartScore": 78,
+      "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+      "symbol": "EsFhx...CMmE",
+      "amount": 31.124359,
+      "timestamp": 1798883112,
+      "ageSeconds": 3835
+    },
+    {
+      "wallet": "BFpHMRN8ZtEcFpcKbyi2jSE7WtogpqqKKBs5Lyt9qeLm",
+      "shortWallet": "BFpHM...qeLm",
+      "smartScore": 78,
+      "mint": "HX2fEDf4ccBhhv4HsWJt29z2srpsDZR9TgsyoXmTpump",
+      "symbol": "HX2fE...pump",
+      "amount": 9820652.410957,
+      "timestamp": 1798877741,
+      "ageSeconds": 9206
+    },
+    {
+      "wallet": "6fsoeniAAQBYLe3MsdwC2ZstRJPmArF8jDXgi95iZvco",
+      "shortWallet": "6fsoe...Zvco",
+      "smartScore": 79,
+      "mint": "9ywuBW6Fhcx3PUVdkuW2WiXc6o81VDHjWPNhaFFE86yE",
+      "symbol": "Rush",
+      "amount": 205317.439694,
+      "timestamp": 1798823791,
+      "ageSeconds": 63156
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+      "symbol": "AOH",
+      "walletCount": 2,
+      "windowMinutes": 11,
+      "confidence": 92,
+      "wallets": [
+        "3Bfz5...62kB",
+        "EvtZn...Loob"
+      ]
+    }
+  ]
 }
